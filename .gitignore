@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.tmp
+antigravity_activity.json
+quota_debug.log
+config.json
+build/
+dist/
+release/
+assets/raw/
+*.spec
